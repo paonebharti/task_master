@@ -1,7 +1,7 @@
-package com.taskmaster.security;
+package com.task_master.security;
 
-import com.taskmaster.entity.User;
-import com.taskmaster.repository.UserRepository;
+import com.task_master.entity.User;
+import com.task_master.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;

@@ -1,10 +1,10 @@
-package com.taskmaster.controller;
+package com.task_master.controller;
 
-import com.taskmaster.dto.TaskDtos.*;
-import com.taskmaster.entity.TaskStatus;
-import com.taskmaster.entity.User;
-import com.taskmaster.service.TaskService;
-import com.taskmaster.service.UserService;
+import com.task_master.dto.TaskDtos.*;
+import com.task_master.entity.TaskStatus;
+import com.task_master.entity.User;
+import com.task_master.service.TaskService;
+import com.task_master.service.UserService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;

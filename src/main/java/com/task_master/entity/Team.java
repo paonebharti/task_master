@@ -1,4 +1,4 @@
-package com.taskmaster.entity;
+package com.task_master.entity;
 
 import jakarta.persistence.*;
 import lombok.*;

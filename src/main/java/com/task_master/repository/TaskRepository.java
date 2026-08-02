@@ -1,6 +1,6 @@
-package com.taskmaster.repository;
+package com.task_master.repository;
 
-import com.taskmaster.entity.Task;
+import com.task_master.entity.Task;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.JpaSpecificationExecutor;
 

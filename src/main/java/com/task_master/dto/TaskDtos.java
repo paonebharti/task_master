@@ -1,6 +1,6 @@
-package com.taskmaster.dto;
+package com.task_master.dto;
 
-import com.taskmaster.entity.TaskStatus;
+import com.task_master.entity.TaskStatus;
 import jakarta.validation.constraints.NotBlank;
 
 import java.time.Instant;

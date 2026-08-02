@@ -1,10 +1,10 @@
-package com.taskmaster.service;
+package com.task_master.service;
 
-import com.taskmaster.dto.AttachmentDtos.*;
-import com.taskmaster.entity.Attachment;
-import com.taskmaster.entity.Task;
-import com.taskmaster.entity.User;
-import com.taskmaster.repository.AttachmentRepository;
+import com.task_master.dto.AttachmentDtos.*;
+import com.task_master.entity.Attachment;
+import com.task_master.entity.Task;
+import com.task_master.entity.User;
+import com.task_master.repository.AttachmentRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 

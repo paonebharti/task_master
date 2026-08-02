@@ -1,6 +1,6 @@
-package com.taskmaster.repository;
+package com.task_master.repository;
 
-import com.taskmaster.entity.User;
+import com.task_master.entity.User;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;

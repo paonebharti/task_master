@@ -1,6 +1,6 @@
-package com.taskmaster.dto;
+package com.task_master.dto;
 
-import com.taskmaster.entity.TeamRole;
+import com.task_master.entity.TeamRole;
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
 

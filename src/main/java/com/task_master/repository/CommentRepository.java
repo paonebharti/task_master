@@ -1,7 +1,7 @@
-package com.taskmaster.repository;
+package com.task_master.repository;
 
-import com.taskmaster.entity.Comment;
-import com.taskmaster.entity.Task;
+import com.task_master.entity.Comment;
+import com.task_master.entity.Task;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.List;

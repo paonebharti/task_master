@@ -1,11 +1,11 @@
-package com.taskmaster.service;
+package com.task_master.service;
 
-import com.taskmaster.dto.TaskDtos.*;
-import com.taskmaster.entity.*;
-import com.taskmaster.exception.AccessDeniedCustomException;
-import com.taskmaster.exception.ResourceNotFoundException;
-import com.taskmaster.repository.TaskRepository;
-import com.taskmaster.repository.UserRepository;
+import com.task_master.dto.TaskDtos.*;
+import com.task_master.entity.*;
+import com.task_master.exception.AccessDeniedCustomException;
+import com.task_master.exception.ResourceNotFoundException;
+import com.task_master.repository.TaskRepository;
+import com.task_master.repository.UserRepository;
 import jakarta.persistence.criteria.Predicate;
 import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.Sort;

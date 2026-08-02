@@ -1,16 +1,16 @@
-package com.taskmaster.service;
+package com.task_master.service;
 
-import com.taskmaster.dto.TeamDtos.*;
-import com.taskmaster.entity.Team;
-import com.taskmaster.entity.TeamMember;
-import com.taskmaster.entity.TeamRole;
-import com.taskmaster.entity.User;
-import com.taskmaster.exception.AccessDeniedCustomException;
-import com.taskmaster.exception.BadRequestException;
-import com.taskmaster.exception.ResourceNotFoundException;
-import com.taskmaster.repository.TeamMemberRepository;
-import com.taskmaster.repository.TeamRepository;
-import com.taskmaster.repository.UserRepository;
+import com.task_master.dto.TeamDtos.*;
+import com.task_master.entity.Team;
+import com.task_master.entity.TeamMember;
+import com.task_master.entity.TeamRole;
+import com.task_master.entity.User;
+import com.task_master.exception.AccessDeniedCustomException;
+import com.task_master.exception.BadRequestException;
+import com.task_master.exception.ResourceNotFoundException;
+import com.task_master.repository.TeamMemberRepository;
+import com.task_master.repository.TeamRepository;
+import com.task_master.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 

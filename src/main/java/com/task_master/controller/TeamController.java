@@ -1,9 +1,9 @@
-package com.taskmaster.controller;
+package com.task_master.controller;
 
-import com.taskmaster.dto.TeamDtos.*;
-import com.taskmaster.entity.User;
-import com.taskmaster.service.TeamService;
-import com.taskmaster.service.UserService;
+import com.task_master.dto.TeamDtos.*;
+import com.task_master.entity.User;
+import com.task_master.service.TeamService;
+import com.task_master.service.UserService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;

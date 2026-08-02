@@ -1,4 +1,4 @@
-package com.taskmaster.exception;
+package com.task_master.exception;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

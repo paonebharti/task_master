@@ -1,7 +1,7 @@
-package com.taskmaster.config;
+package com.task_master.config;
 
-import com.taskmaster.security.CustomUserDetailsService;
-import com.taskmaster.security.JwtAuthFilter;
+import com.task_master.security.CustomUserDetailsService;
+import com.task_master.security.JwtAuthFilter;
 import lombok.RequiredArgsConstructor;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
@@ -36,8 +36,7 @@ public class SecurityConfig {
 
     @Bean
     public DaoAuthenticationProvider authenticationProvider() {
-        DaoAuthenticationProvider provider = new DaoAuthenticationProvider();
-        provider.setUserDetailsService(userDetailsService);
+        DaoAuthenticationProvider provider = new DaoAuthenticationProvider(userDetailsService);
         provider.setPasswordEncoder(passwordEncoder());
         return provider;
     }

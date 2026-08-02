@@ -1,9 +1,9 @@
-package com.taskmaster.controller;
+package com.task_master.controller;
 
-import com.taskmaster.dto.CommentDtos.*;
-import com.taskmaster.entity.User;
-import com.taskmaster.service.CommentService;
-import com.taskmaster.service.UserService;
+import com.task_master.dto.CommentDtos.*;
+import com.task_master.entity.User;
+import com.task_master.service.CommentService;
+import com.task_master.service.UserService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;

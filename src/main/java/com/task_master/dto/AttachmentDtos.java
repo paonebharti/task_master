@@ -1,4 +1,4 @@
-package com.taskmaster.dto;
+package com.task_master.dto;
 
 import jakarta.validation.constraints.NotBlank;
 

@@ -1,10 +1,10 @@
-package com.taskmaster.service;
+package com.task_master.service;
 
-import com.taskmaster.dto.CommentDtos.*;
-import com.taskmaster.entity.Comment;
-import com.taskmaster.entity.Task;
-import com.taskmaster.entity.User;
-import com.taskmaster.repository.CommentRepository;
+import com.task_master.dto.CommentDtos.*;
+import com.task_master.entity.Comment;
+import com.task_master.entity.Task;
+import com.task_master.entity.User;
+import com.task_master.repository.CommentRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 

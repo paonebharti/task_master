@@ -1,4 +1,4 @@
-package com.taskmaster.security;
+package com.task_master.security;
 
 import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.Jwts;

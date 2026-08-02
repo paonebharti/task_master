@@ -1,8 +1,8 @@
-package com.taskmaster.repository;
+package com.task_master.repository;
 
-import com.taskmaster.entity.Team;
-import com.taskmaster.entity.TeamMember;
-import com.taskmaster.entity.User;
+import com.task_master.entity.Team;
+import com.task_master.entity.TeamMember;
+import com.task_master.entity.User;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.List;

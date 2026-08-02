@@ -1,11 +1,11 @@
-package com.taskmaster.service;
+package com.task_master.service;
 
-import com.taskmaster.dto.AuthDtos.*;
-import com.taskmaster.dto.UserDtos;
-import com.taskmaster.entity.User;
-import com.taskmaster.exception.BadRequestException;
-import com.taskmaster.repository.UserRepository;
-import com.taskmaster.security.JwtUtil;
+import com.task_master.dto.AuthDtos.*;
+import com.task_master.dto.UserDtos;
+import com.task_master.entity.User;
+import com.task_master.exception.BadRequestException;
+import com.task_master.repository.UserRepository;
+import com.task_master.security.JwtUtil;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.authentication.AuthenticationManager;
 import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;

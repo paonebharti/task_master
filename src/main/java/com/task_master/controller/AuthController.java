@@ -1,7 +1,7 @@
-package com.taskmaster.controller;
+package com.task_master.controller;
 
-import com.taskmaster.dto.AuthDtos.*;
-import com.taskmaster.service.AuthService;
+import com.task_master.dto.AuthDtos.*;
+import com.task_master.service.AuthService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;

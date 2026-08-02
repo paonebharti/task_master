@@ -1,9 +1,9 @@
-package com.taskmaster.service;
+package com.task_master.service;
 
-import com.taskmaster.dto.UserDtos.*;
-import com.taskmaster.entity.User;
-import com.taskmaster.exception.ResourceNotFoundException;
-import com.taskmaster.repository.UserRepository;
+import com.task_master.dto.UserDtos.*;
+import com.task_master.entity.User;
+import com.task_master.exception.ResourceNotFoundException;
+import com.task_master.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 

@@ -1,4 +1,4 @@
-package com.taskmaster.security;
+package com.task_master.security;
 
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
